@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hard Money Loan Servicing Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Hard Money Loan Servicing Calculator</h1>
+    <p class="intro">
+      Estimate interest-only payments, daily interest accrual, payoff amount, extension fees,
+      late fees, and basic servicing risk status.
+    </p>
+
+    <section class="card">
+      <h2>Loan Inputs</h2>
+
+      <label>
+        Loan Amount
+        <input id="loanAmount" type="number" value="425000" />
+      </label>
+
+      <label>
+        Annual Interest Rate (%)
+        <input id="annualRate" type="number" step="0.01" value="12.00" />
+      </label>
+
+      <label>
+        Origination Date
+        <input id="originationDate" type="date" value="2026-01-01" />
+      </label>
+
+      <label>
+        Maturity Date
+        <input id="maturityDate" type="date" value="2026-07-01" />
+      </label>
+
+      <label>
+        Payoff Date
+        <input id="payoffDate" type="date" value="2026-06-23" />
+      </label>
+
+      <label>
+        Late Fees
+        <input id="lateFees" type="number" value="0" />
+      </label>
+
+      <label>
+        Other Unpaid Fees
+        <input id="unpaidFees" type="number" value="0" />
+      </label>
+
+      <label>
+        Extension Fee (% of Loan Amount)
+        <input id="extensionFeePercent" type="number" step="0.01" value="1.00" />
+      </label>
+
+      <label class="checkbox-row">
+        <input id="includeExtensionFee" type="checkbox" />
+        Include extension fee
+      </label>
+
+      <button onclick="calculatePayoff()">Calculate Payoff</button>
+    </section>
+
+    <section class="card results">
+      <h2>Results</h2>
+      <div id="results">
+        <p>Enter loan terms and click <strong>Calculate Payoff</strong>.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Notes</h2>
+      <p>
+        This is a sample calculator for portfolio management and servicing workflow purposes.
+        It does not replace loan documents, servicing system records, legal review, or payoff
+        statement procedures.
+      </p>
+    </section>
+  </main>
+
+  <script src="calculator.js"></script>
+</body>
+</html>

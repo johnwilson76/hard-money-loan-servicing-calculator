@@ -1,0 +1,4 @@
+Loan ID,Loan Amount,Annual Rate,Origination Date,Maturity Date,Payoff Date,Late Fees,Unpaid Fees,Extension Fee %,Include Extension Fee
+HM-1001,425000,12.00,2026-01-01,2026-07-01,2026-06-23,0,0,1.00,No
+HM-1002,310000,13.50,2026-01-10,2026-07-10,2026-07-20,750,250,1.00,Yes
+HM-1003,575000,11.75,2026-03-01,2026-09-01,2026-08-15,0,500,1.00,No
